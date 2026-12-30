@@ -1,1 +1,1 @@
-# data-quality-checke
+# data-quality-checker
